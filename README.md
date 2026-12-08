@@ -22,4 +22,4 @@ Software LICENSE and each site's LICENSE-ASSETS/NOTICE remain applicable; reposi
 Dependency updates: [repository policy](docs/dependency-updates.md).
 
 
-サイトの独立したタグ公開・承認・有効化条件: [公開手順](docs/site-release.ja.md)。
+main マージ後のサイト配備条件と例外手順: [公開手順](docs/site-release.ja.md)。
